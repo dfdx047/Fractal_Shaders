@@ -1,0 +1,14 @@
+{
+  "titleId": "0005000010110000",
+  "gameName": "TEKKEN TAG TOURNAMENT 2 Wii U EDITION",
+  "appVersion": "0.2-beta",
+  "device": "Xiaomi 25097RP43C",
+  "gpu": "qcom",
+  "driver": "",
+  "shaders": 1406,
+  "pipelines": 2120,
+  "assets": {
+    "shaders": "0005000010110000_shaders_pe49ffdf455-20261129-013746-c369b6.bin",
+    "vkpipeline": "0005000010110000_vkpipeline_pe49ffdf455-20261129-013748-158ac9.bin"
+  }
+}
