@@ -1,0 +1,14 @@
+{
+  "titleId": "0005000010145c00",
+  "gameName": "SUPER MARIO 3D WORLD",
+  "appVersion": "0.2-beta",
+  "device": "motorola moto g(9) play",
+  "gpu": "qcom",
+  "driver": "",
+  "shaders": 771,
+  "pipelines": 712,
+  "assets": {
+    "shaders": "0005000010145c00_shaders_p3dba3b7f42-20261130-111655-4d6f47.bin",
+    "vkpipeline": "0005000010145c00_vkpipeline_p3dba3b7f42-20261130-111658-a795de.bin"
+  }
+}
