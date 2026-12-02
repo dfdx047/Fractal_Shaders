@@ -1,0 +1,14 @@
+{
+  "titleId": "0005000010106100",
+  "gameName": "SUPER MARIO 3D WORLD",
+  "appVersion": "0.2-beta",
+  "device": "samsung SM-A065M",
+  "gpu": "mt6768",
+  "driver": "",
+  "shaders": 236,
+  "pipelines": 215,
+  "assets": {
+    "shaders": "0005000010106100_shaders_pa6bc92d8fa-20261202-143346-d58be1.bin",
+    "vkpipeline": "0005000010106100_vkpipeline_pa6bc92d8fa-20261202-143348-495cff.bin"
+  }
+}
