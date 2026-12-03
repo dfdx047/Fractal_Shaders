@@ -1,0 +1,14 @@
+{
+  "titleId": "0005000010145d00",
+  "gameName": "SUPER MARIO 3D WORLD",
+  "appVersion": "0.2-beta",
+  "device": "Xiaomi 23028RA60L",
+  "gpu": "qcom",
+  "driver": "",
+  "shaders": 773,
+  "pipelines": 710,
+  "assets": {
+    "shaders": "0005000010145d00_shaders_p82faa8fe97-20261203-202940-68e528.bin",
+    "vkpipeline": "0005000010145d00_vkpipeline_p82faa8fe97-20261203-202942-2bd033.bin"
+  }
+}
