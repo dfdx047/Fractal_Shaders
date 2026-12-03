@@ -1,0 +1,14 @@
+{
+  "titleId": "00050000101c9400",
+  "gameName": "The Legend of Zelda Breath of the Wild",
+  "appVersion": "0.2-beta",
+  "device": "Xiaomi 22021211RG",
+  "gpu": "qcom",
+  "driver": "",
+  "shaders": 3956,
+  "pipelines": 9130,
+  "assets": {
+    "shaders": "00050000101c9400_shaders_p0635b6af30-20261203-023327-0e87c4.bin",
+    "vkpipeline": "00050000101c9400_vkpipeline_p0635b6af30-20261203-023332-e40a48.bin"
+  }
+}
