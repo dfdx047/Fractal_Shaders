@@ -1,0 +1,14 @@
+{
+  "titleId": "000500001010ed00",
+  "gameName": "MARIO KART 8",
+  "appVersion": "0.2-beta",
+  "device": "HONOR NDL-W09",
+  "gpu": "qcom",
+  "driver": "",
+  "shaders": 175,
+  "pipelines": 117,
+  "assets": {
+    "shaders": "000500001010ed00_shaders_p0a98cbf8cf-20261204-064110-488623.bin",
+    "vkpipeline": "000500001010ed00_vkpipeline_p0a98cbf8cf-20261204-064113-2f4e2f.bin"
+  }
+}
