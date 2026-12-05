@@ -1,0 +1,14 @@
+{
+  "titleId": "0005000010140500",
+  "gameName": "WATCH_DOGS",
+  "appVersion": "0.2-beta",
+  "device": "AYANEO Pocket FIT",
+  "gpu": "qcom",
+  "driver": "",
+  "shaders": 1464,
+  "pipelines": 2561,
+  "assets": {
+    "shaders": "0005000010140500_shaders_pdca0fd1074-20261205-115738-8b6bda.bin",
+    "vkpipeline": "0005000010140500_vkpipeline_pdca0fd1074-20261205-115740-d93c15.bin"
+  }
+}
