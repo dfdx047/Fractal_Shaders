@@ -1,0 +1,14 @@
+{
+  "titleId": "0005000010176900",
+  "gameName": "Splatoon",
+  "appVersion": "0.2-beta",
+  "device": "samsung SM-S741W",
+  "gpu": "s5e9955",
+  "driver": "",
+  "shaders": 876,
+  "pipelines": 1069,
+  "assets": {
+    "shaders": "0005000010176900_shaders_p257e303153-20261205-174801-66af60.bin",
+    "vkpipeline": "0005000010176900_vkpipeline_p257e303153-20261205-174803-977d72.bin"
+  }
+}
