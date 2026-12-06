@@ -1,0 +1,14 @@
+{
+  "titleId": "000500001f600a00",
+  "gameName": "PAPER MARIO Color Splash",
+  "appVersion": "0.2-beta",
+  "device": "AYN AYN Thor",
+  "gpu": "qcom",
+  "driver": "",
+  "shaders": 371,
+  "pipelines": 1291,
+  "assets": {
+    "shaders": "000500001f600a00_shaders_pb9a45b06c2-20261206-101716-310e72.bin",
+    "vkpipeline": "000500001f600a00_vkpipeline_pb9a45b06c2-20261206-101718-ce7c47.bin"
+  }
+}
