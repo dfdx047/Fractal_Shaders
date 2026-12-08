@@ -1,0 +1,14 @@
+{
+  "titleId": "000500001010ec00",
+  "gameName": "MARIO KART 8",
+  "appVersion": "0.3-beta",
+  "device": "samsung SM-G780G",
+  "gpu": "qcom",
+  "driver": "",
+  "shaders": 3113,
+  "pipelines": 3197,
+  "assets": {
+    "shaders": "000500001010ec00_shaders_p9a41e64e54-20261208-145724-1cf8f4.bin",
+    "vkpipeline": "000500001010ec00_vkpipeline_p9a41e64e54-20261208-145727-4c5673.bin"
+  }
+}
