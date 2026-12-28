@@ -1,0 +1,14 @@
+{
+  "titleId": "0005000010128800",
+  "gameName": "Need for Speed™ Most Wanted U",
+  "appVersion": "44640dad",
+  "device": "samsung SM-S948B",
+  "gpu": "qcom",
+  "driver": "",
+  "shaders": 387,
+  "pipelines": 354,
+  "assets": {
+    "shaders": "0005000010128800_shaders_p2ec2ea4f80-20261206-130149-77eeb0.bin",
+    "vkpipeline": "0005000010128800_vkpipeline_p2ec2ea4f80-20261206-130152-52b9cd.bin"
+  }
+}
