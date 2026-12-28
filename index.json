@@ -12,21 +12,39 @@
     },
     "000500001010ec00": {
       "name": "Mario Kart 8",
-      "shaders": 2070,
-      "pipelines": 2305,
-      "shadersSize": 2212228,
-      "pipelinesSize": 1087606,
-      "updated": "2026-12-28T08:33:23Z",
-      "contributors": 3
+      "shaders": 2669,
+      "pipelines": 3700,
+      "shadersSize": 2832681,
+      "pipelinesSize": 1797367,
+      "updated": "2026-12-28T08:34:03Z",
+      "contributors": 4
+    },
+    "000500001010ed00": {
+      "name": "MARIO KART 8",
+      "shaders": 1517,
+      "pipelines": 1226,
+      "shadersSize": 1583950,
+      "pipelinesSize": 603682,
+      "updated": "2026-12-28T08:34:03Z",
+      "contributors": 1
+    },
+    "000500001010f800": {
+      "name": "TEKKEN TAG TOURNAMENT 2 Wii U EDITION",
+      "shaders": 641,
+      "pipelines": 817,
+      "shadersSize": 816762,
+      "pipelinesSize": 400731,
+      "updated": "2026-12-28T08:34:03Z",
+      "contributors": 1
     },
     "0005000010111700": {
       "name": "Injustice: Gods Among Us",
-      "shaders": 257,
-      "pipelines": 339,
-      "shadersSize": 338337,
-      "pipelinesSize": 128248,
-      "updated": "2026-12-28T08:33:23Z",
-      "contributors": 1
+      "shaders": 2223,
+      "pipelines": 4908,
+      "shadersSize": 2778141,
+      "pipelinesSize": 2013009,
+      "updated": "2026-12-28T08:34:03Z",
+      "contributors": 2
     },
     "0005000010128800": {
       "name": "Need for Speed™ Most Wanted U",
