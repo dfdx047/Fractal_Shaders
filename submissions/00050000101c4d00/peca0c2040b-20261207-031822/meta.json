@@ -1,0 +1,14 @@
+{
+  "titleId": "00050000101c4d00",
+  "gameName": "Xenoblade Chronicles X",
+  "appVersion": "0.3-beta",
+  "device": "samsung SM-A556E",
+  "gpu": "s5e8845",
+  "driver": "",
+  "shaders": 2735,
+  "pipelines": 6121,
+  "assets": {
+    "shaders": "00050000101c4d00_shaders_peca0c2040b-20261207-031759-1b02be.bin",
+    "vkpipeline": "00050000101c4d00_vkpipeline_peca0c2040b-20261207-031820-548748.bin"
+  }
+}
