@@ -13,11 +13,20 @@
     "000500001010ec00": {
       "name": "Mario Kart 8",
       "shaders": 2070,
-      "pipelines": 2207,
+      "pipelines": 2305,
       "shadersSize": 2212228,
-      "pipelinesSize": 1055888,
-      "updated": "2026-12-28T08:30:49Z",
-      "contributors": 2
+      "pipelinesSize": 1087606,
+      "updated": "2026-12-28T08:33:23Z",
+      "contributors": 3
+    },
+    "0005000010111700": {
+      "name": "Injustice: Gods Among Us",
+      "shaders": 257,
+      "pipelines": 339,
+      "shadersSize": 338337,
+      "pipelinesSize": 128248,
+      "updated": "2026-12-28T08:33:23Z",
+      "contributors": 1
     },
     "0005000010128800": {
       "name": "Need for Speed™ Most Wanted U",
@@ -46,6 +55,15 @@
       "updated": "2026-12-28T08:32:29Z",
       "contributors": 1
     },
+    "0005000010142000": {
+      "name": "WATCH_DOGS",
+      "shaders": 438,
+      "pipelines": 347,
+      "shadersSize": 503290,
+      "pipelinesSize": 188662,
+      "updated": "2026-12-28T08:33:23Z",
+      "contributors": 1
+    },
     "0005000010142400": {
       "name": "New SUPER LUIGI U",
       "shaders": 335,
@@ -63,6 +81,24 @@
       "pipelinesSize": 456856,
       "updated": "2026-12-28T08:30:49Z",
       "contributors": 2
+    },
+    "0005000010145000": {
+      "name": "Super Smash Bros. for Wii U",
+      "shaders": 2987,
+      "pipelines": 7392,
+      "shadersSize": 4219082,
+      "pipelinesSize": 2640662,
+      "updated": "2026-12-28T08:33:23Z",
+      "contributors": 1
+    },
+    "0005000010145c00": {
+      "name": "SUPER MARIO 3D WORLD",
+      "shaders": 418,
+      "pipelines": 394,
+      "shadersSize": 543792,
+      "pipelinesSize": 214547,
+      "updated": "2026-12-28T08:33:23Z",
+      "contributors": 1
     },
     "000500001017d800": {
       "name": "Hyrule Warriors",
@@ -89,6 +125,15 @@
       "shadersSize": 2631237,
       "pipelinesSize": 616717,
       "updated": "2026-12-28T08:31:42Z",
+      "contributors": 1
+    },
+    "00050000101a3500": {
+      "name": "Mario Tennis: Ultra Smash",
+      "shaders": 612,
+      "pipelines": 527,
+      "shadersSize": 781422,
+      "pipelinesSize": 308670,
+      "updated": "2026-12-28T08:33:23Z",
       "contributors": 1
     },
     "00050000101c9400": {
