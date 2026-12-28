@@ -1,6 +1,15 @@
 {
   "version": 1,
   "titles": {
+    "0005000010101e00": {
+      "name": "New SUPER MARIO BROS. U",
+      "shaders": 396,
+      "pipelines": 520,
+      "shadersSize": 580484,
+      "pipelinesSize": 220104,
+      "updated": "2026-12-28T08:38:05Z",
+      "contributors": 1
+    },
     "0005000010102100": {
       "name": "Nintendo Land",
       "shaders": 384,
@@ -75,12 +84,12 @@
     },
     "0005000010128800": {
       "name": "Need for Speed™ Most Wanted U",
-      "shaders": 482,
-      "pipelines": 415,
-      "shadersSize": 511382,
-      "pipelinesSize": 207370,
-      "updated": "2026-12-28T08:32:29Z",
-      "contributors": 1
+      "shaders": 489,
+      "pipelines": 757,
+      "shadersSize": 528800,
+      "pipelinesSize": 376119,
+      "updated": "2026-12-28T08:38:05Z",
+      "contributors": 2
     },
     "000500001012ba00": {
       "name": "DEUS EX: HUMAN REV. DIRECTOR'S CUT",
@@ -210,12 +219,12 @@
     },
     "00050000101c9400": {
       "name": "The Legend of Zelda Breath of the Wild",
-      "shaders": 8705,
-      "pipelines": 57244,
-      "shadersSize": 18535776,
-      "pipelinesSize": 30651225,
-      "updated": "2026-12-28T08:37:11Z",
-      "contributors": 9
+      "shaders": 8713,
+      "pipelines": 61594,
+      "shadersSize": 18546789,
+      "pipelinesSize": 33315617,
+      "updated": "2026-12-28T08:38:05Z",
+      "contributors": 11
     },
     "00050000101c9500": {
       "name": "The Legend of Zelda Breath of the Wild",
@@ -233,6 +242,15 @@
       "shadersSize": 134769,
       "pipelinesSize": 141556,
       "updated": "2026-12-28T08:32:29Z",
+      "contributors": 1
+    },
+    "000500001f600a00": {
+      "name": "PAPER MARIO Color Splash",
+      "shaders": 371,
+      "pipelines": 1291,
+      "shadersSize": 539520,
+      "pipelinesSize": 836405,
+      "updated": "2026-12-28T08:38:05Z",
       "contributors": 1
     }
   }
