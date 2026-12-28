@@ -1,42 +1,152 @@
-name: Validate submission
+name: Validate and Auto-Merge Submission
 
-# Runs on pull_request (never pull_request_target): the token is read-only and no secrets are exposed
-# to code from forks. The checker itself is taken from the base branch, so a pull request cannot
-# weaken the rules it is checked against.
+# Runs on pull_request_target from the trusted main branch so valid shader cache submissions
+# (both from the Fractal app's Cloudflare Worker and from forks) are validated with trusted
+# scripts, automatically merged, processed into the "caches" release, indexed in index.json,
+# and cleaned up in a single serialized job (avoiding GitHub's GITHUB_TOKEN push trigger block).
 on:
-  pull_request:
+  pull_request_target:
     branches: [main]
+    types: [opened, synchronize, reopened]
 
 permissions:
-  contents: read
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: fractal-shaders-merge
+  cancel-in-progress: false
 
 jobs:
-  validate:
+  validate-and-merge:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
-      - name: Check out the base branch (trusted tools)
+      - name: Check out trusted main branch
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.base.sha }}
+          ref: main
           path: base
-          persist-credentials: false
 
-      # The default ref is the pull request merged into the base branch (refs/pull/N/merge).
-      - name: Check out the pull request
+      - name: Check whether PR is a pure submissions/ PR
+        id: scope
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, sys
+          pr = os.environ["PR_NUMBER"]
+          out = subprocess.check_output(
+              ["gh", "pr", "view", pr, "--json", "files,headRefName,isCrossRepository"],
+              text=True,
+          )
+          data = json.loads(out)
+          files = [f["path"] for f in data.get("files", [])]
+          is_sub = bool(files) and all(p.startswith("submissions/") for p in files)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
+              fh.write(f"is_submission={'true' if is_sub else 'false'}\n")
+              fh.write(f"head_ref={data.get('headRefName', '')}\n")
+              fh.write(f"is_fork={'true' if data.get('isCrossRepository') else 'false'}\n")
+          print(f"PR #{pr}: {len(files)} file(s), is_submission={is_sub}")
+          PY
+
+      - name: Check out pull request commit (data only, never executed)
+        if: steps.scope.outputs.is_submission == 'true'
         uses: actions/checkout@v4
         with:
+          ref: refs/pull/${{ github.event.pull_request.number }}/head
           path: pr
           fetch-depth: 0
           persist-credentials: false
 
-      # Cache files sent by the app are assets of the "submissions" release named in meta.json;
-      # reading a public release only needs the read-only token.
-      - name: Validate changed files
+      - name: Validate submission
+        id: validate
+        if: steps.scope.outputs.is_submission == 'true'
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-        run: >
-          python3 base/tools/validate_submission.py --root pr --diff "$BASE_SHA" HEAD
-          --work-dir "$RUNNER_TEMP/assets"
+        run: |
+          set +e
+          python3 base/tools/validate_submission.py --root pr --diff "$BASE_SHA" HEAD \
+            --work-dir "$RUNNER_TEMP/assets" > "$RUNNER_TEMP/validate.log" 2>&1
+          rc=$?
+          cat "$RUNNER_TEMP/validate.log"
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+          exit 0
+
+      - name: Handle invalid submission (comment, close PR, clean up)
+        if: steps.scope.outputs.is_submission == 'true' && steps.validate.outputs.rc != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_REF: ${{ steps.scope.outputs.head_ref }}
+          IS_FORK: ${{ steps.scope.outputs.is_fork }}
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess
+          pr = os.environ["PR_NUMBER"]
+          repo = os.environ["GH_REPO"]
+          log = open(os.path.join(os.environ["RUNNER_TEMP"], "validate.log"), encoding="utf-8", errors="replace").read().strip()
+          msg = (
+              "Automatic validation failed; closing this submission pull request.\n\n"
+              "```\n" + log[-3500:] + "\n```"
+          )
+          subprocess.run(["gh", "pr", "comment", pr, "--body", msg], check=False)
+          subprocess.run(["gh", "pr", "close", pr], check=False)
+          # Clean up same-repo submission branch if present
+          head_ref = os.environ.get("HEAD_REF", "")
+          if os.environ.get("IS_FORK") != "true" and head_ref.startswith("submission/"):
+              subprocess.run(["gh", "api", "-X", "DELETE", f"repos/{repo}/git/refs/heads/{head_ref}"], check=False)
+          PY
+          exit 1
+
+      - name: Auto-merge valid submission PR
+        if: steps.scope.outputs.is_submission == 'true' && steps.validate.outputs.rc == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          gh pr merge "$PR_NUMBER" --squash --delete-branch || gh pr merge "$PR_NUMBER" --merge --delete-branch
+
+      - name: Process merged submission into caches release and index.json
+        if: steps.scope.outputs.is_submission == 'true' && steps.validate.outputs.rc == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          cd base
+          git fetch origin main
+          git reset --hard origin/main
+          python3 tools/process_submissions.py --tag caches --work-dir "$RUNNER_TEMP/caches" \
+            --used-assets "$RUNNER_TEMP/used_assets.txt"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Merge community shader submission (PR #$PR_NUMBER)"
+            pushed=0
+            for i in 1 2 3; do
+              if git push origin HEAD:main; then
+                pushed=1
+                break
+              fi
+              git pull --rebase origin main
+            done
+            if [ "$pushed" != "1" ]; then
+              echo "::error::Failed to push updated index.json"
+              exit 1
+            fi
+          fi
+
+          if [ -s "$RUNNER_TEMP/used_assets.txt" ]; then
+            python3 tools/process_submissions.py --delete-assets "$RUNNER_TEMP/used_assets.txt"
+          fi
+
+          gh pr comment "$PR_NUMBER" --body "Automatically validated, merged into the \`caches\` release, and indexed in \`index.json\`." || true
