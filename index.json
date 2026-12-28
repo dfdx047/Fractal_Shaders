@@ -30,12 +30,12 @@
     },
     "000500001010ed00": {
       "name": "MARIO KART 8",
-      "shaders": 1517,
-      "pipelines": 1226,
-      "shadersSize": 1583950,
-      "pipelinesSize": 603682,
-      "updated": "2026-12-28T08:34:03Z",
-      "contributors": 1
+      "shaders": 1526,
+      "pipelines": 1343,
+      "shadersSize": 1590225,
+      "pipelinesSize": 643584,
+      "updated": "2026-12-28T08:36:02Z",
+      "contributors": 2
     },
     "000500001010f800": {
       "name": "TEKKEN TAG TOURNAMENT 2 Wii U EDITION",
@@ -145,6 +145,24 @@
       "updated": "2026-12-28T08:35:00Z",
       "contributors": 2
     },
+    "0005000010145d00": {
+      "name": "SUPER MARIO 3D WORLD",
+      "shaders": 773,
+      "pipelines": 710,
+      "shadersSize": 1113989,
+      "pipelinesSize": 423107,
+      "updated": "2026-12-28T08:36:02Z",
+      "contributors": 1
+    },
+    "0005000010176900": {
+      "name": "Splatoon",
+      "shaders": 9,
+      "pipelines": 4,
+      "shadersSize": 6921,
+      "pipelinesSize": 2932,
+      "updated": "2026-12-28T08:36:02Z",
+      "contributors": 1
+    },
     "000500001017d800": {
       "name": "Hyrule Warriors",
       "shaders": 287,
@@ -183,12 +201,12 @@
     },
     "00050000101c9400": {
       "name": "The Legend of Zelda Breath of the Wild",
-      "shaders": 8680,
-      "pipelines": 43977,
-      "shadersSize": 18490531,
-      "pipelinesSize": 22519867,
-      "updated": "2026-12-28T08:35:00Z",
-      "contributors": 4
+      "shaders": 8696,
+      "pipelines": 49059,
+      "shadersSize": 18515249,
+      "pipelinesSize": 25655284,
+      "updated": "2026-12-28T08:36:02Z",
+      "contributors": 8
     },
     "00050000101c9500": {
       "name": "The Legend of Zelda Breath of the Wild",
