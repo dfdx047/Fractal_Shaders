@@ -1,0 +1,14 @@
+{
+  "titleId": "000500001010ad00",
+  "gameName": "Darksiders II",
+  "appVersion": "0.4-beta",
+  "device": "Retroid Pocket 5",
+  "gpu": "Adreno 650",
+  "driver": "Turnip T30",
+  "shaders": 0,
+  "pipelines": 0,
+  "assets": {
+    "shaders": "000500001010ad00_shaders_pf9331e8997-20261228-084153-19f097.bin",
+    "vkpipeline": "000500001010ad00_vkpipeline_pf9331e8997-20261228-084154-9d7795.bin"
+  }
+}
