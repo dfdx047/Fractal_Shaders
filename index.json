@@ -30,12 +30,12 @@
     },
     "000500001010ec00": {
       "name": "Mario Kart 8",
-      "shaders": 2669,
-      "pipelines": 3700,
-      "shadersSize": 2832681,
-      "pipelinesSize": 1797367,
-      "updated": "2026-12-28T08:34:03Z",
-      "contributors": 4
+      "shaders": 3892,
+      "pipelines": 5051,
+      "shadersSize": 4063417,
+      "pipelinesSize": 2490497,
+      "updated": "2026-12-28T08:39:37Z",
+      "contributors": 5
     },
     "000500001010ed00": {
       "name": "MARIO KART 8",
@@ -166,11 +166,11 @@
     "0005000010145d00": {
       "name": "SUPER MARIO 3D WORLD",
       "shaders": 773,
-      "pipelines": 710,
+      "pipelines": 931,
       "shadersSize": 1113989,
-      "pipelinesSize": 423107,
-      "updated": "2026-12-28T08:36:02Z",
-      "contributors": 1
+      "pipelinesSize": 530572,
+      "updated": "2026-12-28T08:39:37Z",
+      "contributors": 2
     },
     "0005000010176900": {
       "name": "Splatoon",
@@ -250,8 +250,8 @@
       "pipelines": 58537,
       "shadersSize": 19529660,
       "pipelinesSize": 31206955,
-      "updated": "2026-12-28T08:37:11Z",
-      "contributors": 2
+      "updated": "2026-12-28T08:39:37Z",
+      "contributors": 4
     },
     "00050000101df500": {
       "name": "POKKÉN TOURNAMENT",
