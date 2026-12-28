@@ -156,12 +156,12 @@
     },
     "0005000010145c00": {
       "name": "SUPER MARIO 3D WORLD",
-      "shaders": 771,
-      "pipelines": 916,
-      "shadersSize": 1108523,
-      "pipelinesSize": 549987,
-      "updated": "2026-12-28T08:35:00Z",
-      "contributors": 2
+      "shaders": 2622,
+      "pipelines": 3692,
+      "shadersSize": 4408226,
+      "pipelinesSize": 2378404,
+      "updated": "2026-12-28T08:38:47Z",
+      "contributors": 3
     },
     "0005000010145d00": {
       "name": "SUPER MARIO 3D WORLD",
@@ -217,14 +217,32 @@
       "updated": "2026-12-28T08:33:23Z",
       "contributors": 1
     },
+    "00050000101bef00": {
+      "name": "LEGO® MARVEL's Avengers",
+      "shaders": 479,
+      "pipelines": 476,
+      "shadersSize": 603481,
+      "pipelinesSize": 217224,
+      "updated": "2026-12-28T08:38:47Z",
+      "contributors": 1
+    },
+    "00050000101c4d00": {
+      "name": "Xenoblade Chronicles X",
+      "shaders": 2735,
+      "pipelines": 6121,
+      "shadersSize": 2609550,
+      "pipelinesSize": 2207584,
+      "updated": "2026-12-28T08:38:47Z",
+      "contributors": 1
+    },
     "00050000101c9400": {
       "name": "The Legend of Zelda Breath of the Wild",
       "shaders": 8713,
-      "pipelines": 61594,
+      "pipelines": 61760,
       "shadersSize": 18546789,
-      "pipelinesSize": 33315617,
-      "updated": "2026-12-28T08:38:05Z",
-      "contributors": 11
+      "pipelinesSize": 33375742,
+      "updated": "2026-12-28T08:38:47Z",
+      "contributors": 13
     },
     "00050000101c9500": {
       "name": "The Legend of Zelda Breath of the Wild",
