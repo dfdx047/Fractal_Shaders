@@ -1,0 +1,14 @@
+{
+  "titleId": "0005000010170600",
+  "gameName": "KAMEN RIDER BATTRIDE WAR Ⅱ PREMIUM TV&MOVIE SOUND ED.",
+  "appVersion": "0.2-beta",
+  "device": "realme RMX3501",
+  "gpu": "ums9230_nico",
+  "driver": "",
+  "shaders": 494,
+  "pipelines": 903,
+  "assets": {
+    "shaders": "0005000010170600_shaders_pf86daa8251-20261215-151129-07f10a.bin",
+    "vkpipeline": "0005000010170600_vkpipeline_pf86daa8251-20261215-151135-d58401.bin"
+  }
+}
