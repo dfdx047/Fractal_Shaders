@@ -1,0 +1,14 @@
+{
+  "titleId": "0005000010101e00",
+  "gameName": "New SUPER MARIO BROS. U",
+  "appVersion": "0.2-beta",
+  "device": "Xiaomi 2412DPC0AG",
+  "gpu": "mt6899",
+  "driver": "",
+  "shaders": 396,
+  "pipelines": 520,
+  "assets": {
+    "shaders": "0005000010101e00_shaders_pe8fc2ff2bf-20261206-162904-11c4b7.bin",
+    "vkpipeline": "0005000010101e00_vkpipeline_pe8fc2ff2bf-20261206-162906-533a80.bin"
+  }
+}
