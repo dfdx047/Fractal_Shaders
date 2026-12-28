@@ -1,0 +1,14 @@
+{
+  "titleId": "000500001011f300",
+  "gameName": "The Walking Dead : Survival Instinct",
+  "appVersion": "0.2-beta",
+  "device": "vivo V2430",
+  "gpu": "ums9230_6h10",
+  "driver": "",
+  "shaders": 11,
+  "pipelines": 9,
+  "assets": {
+    "shaders": "000500001011f300_shaders_pb635a6b39f-20261130-091858-9167ff.bin",
+    "vkpipeline": "000500001011f300_vkpipeline_pb635a6b39f-20261130-091900-3e0594.bin"
+  }
+}
