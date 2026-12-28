@@ -1,0 +1,14 @@
+{
+  "titleId": "0005000010145c00",
+  "gameName": "SUPER MARIO 3D WORLD",
+  "appVersion": "0.3-beta",
+  "device": "Anbernic RG 406H",
+  "gpu": "ums9620_2h10",
+  "driver": "",
+  "shaders": 755,
+  "pipelines": 731,
+  "assets": {
+    "shaders": "0005000010145c00_shaders_pb3f715276d-20261215-231821-a41ce3.bin",
+    "vkpipeline": "0005000010145c00_vkpipeline_pb3f715276d-20261215-231823-51a6b0.bin"
+  }
+}
