@@ -3,12 +3,12 @@
   "titles": {
     "000500001010ec00": {
       "name": "Mario Kart 8",
-      "shaders": 1669,
-      "pipelines": 1846,
-      "shadersSize": 1746372,
-      "pipelinesSize": 869703,
-      "updated": "2026-11-16T22:05:41Z",
-      "contributors": 1
+      "shaders": 2070,
+      "pipelines": 2207,
+      "shadersSize": 2212228,
+      "pipelinesSize": 1055888,
+      "updated": "2026-12-28T08:30:49Z",
+      "contributors": 2
     },
     "000500001012ba00": {
       "name": "DEUS EX: HUMAN REV. DIRECTOR'S CUT",
@@ -19,14 +19,23 @@
       "updated": "2026-11-16T22:18:19Z",
       "contributors": 1
     },
+    "0005000010142400": {
+      "name": "New SUPER LUIGI U",
+      "shaders": 335,
+      "pipelines": 440,
+      "shadersSize": 485523,
+      "pipelinesSize": 181987,
+      "updated": "2026-12-28T08:30:49Z",
+      "contributors": 1
+    },
     "0005000010143500": {
       "name": "THE LEGEND OF ZELDA The Wind Waker HD",
       "shaders": 2013,
-      "pipelines": 1381,
+      "pipelines": 1523,
       "shadersSize": 1149284,
-      "pipelinesSize": 418896,
-      "updated": "2026-12-28T08:30:10Z",
-      "contributors": 1
+      "pipelinesSize": 456856,
+      "updated": "2026-12-28T08:30:49Z",
+      "contributors": 2
     },
     "0005000010180600": {
       "name": "Captain Toad: Treasure Tracker",
@@ -35,6 +44,15 @@
       "shadersSize": 158474,
       "pipelinesSize": 129180,
       "updated": "2026-12-28T08:30:10Z",
+      "contributors": 1
+    },
+    "00050000101c9400": {
+      "name": "The Legend of Zelda Breath of the Wild",
+      "shaders": 2863,
+      "pipelines": 5287,
+      "shadersSize": 5629752,
+      "pipelinesSize": 3098764,
+      "updated": "2026-12-28T08:30:49Z",
       "contributors": 1
     }
   }
