@@ -18,6 +18,24 @@
       "pipelinesSize": 81206,
       "updated": "2026-11-16T22:18:19Z",
       "contributors": 1
+    },
+    "0005000010143500": {
+      "name": "THE LEGEND OF ZELDA The Wind Waker HD",
+      "shaders": 2013,
+      "pipelines": 1381,
+      "shadersSize": 1149284,
+      "pipelinesSize": 418896,
+      "updated": "2026-12-28T08:30:10Z",
+      "contributors": 1
+    },
+    "0005000010180600": {
+      "name": "Captain Toad: Treasure Tracker",
+      "shaders": 142,
+      "pipelines": 271,
+      "shadersSize": 158474,
+      "pipelinesSize": 129180,
+      "updated": "2026-12-28T08:30:10Z",
+      "contributors": 1
     }
   }
 }
