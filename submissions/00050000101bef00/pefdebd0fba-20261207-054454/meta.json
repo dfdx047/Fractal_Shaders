@@ -1,0 +1,14 @@
+{
+  "titleId": "00050000101bef00",
+  "gameName": "LEGO® MARVEL's Avengers",
+  "appVersion": "0.2-beta",
+  "device": "Xiaomi 2311DRK48I",
+  "gpu": "mt6897",
+  "driver": "",
+  "shaders": 479,
+  "pipelines": 476,
+  "assets": {
+    "shaders": "00050000101bef00_shaders_pefdebd0fba-20261207-054451-692d48.bin",
+    "vkpipeline": "00050000101bef00_vkpipeline_pefdebd0fba-20261207-054453-cbd94d.bin"
+  }
+}
