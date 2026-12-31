@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 DFD (dfdx047)
+
 // Fractal shader cache uploads (no account needed in the app).
 //
 //   POST /v1/upload?titleId=<16 hex>&kind=shaders|vkpipeline&installId=<random id of the installation>

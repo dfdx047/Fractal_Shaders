@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 DFD (dfdx047)
+
 """Validate shader cache submissions.
 
 A submission is one folder, submissions/<titleid>/<name>/, in one of two forms:

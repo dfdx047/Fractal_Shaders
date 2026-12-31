@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 DFD (dfdx047)
+
 """Merge Cemu FileCache shader/pipeline caches, or print information about them.
 
     merge_cache.py --out OUT IN1 [IN2 ...]   union of entries keyed by (name1, name2); first one wins

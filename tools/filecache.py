@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 DFD (dfdx047)
+
 """Reader/writer for Cemu "FileCache" containers (pure Python, stdlib only).
 
 This mirrors src/Cemu/FileCache/FileCache.cpp in Cemu (and Fractal, its Android fork).
