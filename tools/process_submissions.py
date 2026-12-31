@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 DFD (dfdx047)
+
 """Merge accepted submissions into the canonical caches and update index.json.
 
 Called by .github/workflows/merge.yml after a pull request is merged into main. For every

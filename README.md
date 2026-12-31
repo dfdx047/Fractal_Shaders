@@ -106,3 +106,9 @@ Cachés de shaders de la comunidad para Fractal. En la app, abre el menú del ju
 envío se convierte en un pull request que se revisa antes de entrar) o abre un pull request con la carpeta `submissions/<titleid>/<nombre>/` como se muestra
 arriba. Las cachés de Cemu de PC del mismo juego son compatibles. Las cachés solo contienen shaders
 generados por el emulador, sin código ni datos del juego; las solicitudes de eliminación van en issues.
+
+## How to Credit · Como dar crédito
+
+- Code in [`tools/`](tools/) and [`worker/`](worker/) is authored by **DFD (dfdx047)** under the **MIT License** ([`tools/LICENSE`](tools/LICENSE), [`worker/LICENSE`](worker/LICENSE)). If you reuse these scripts, keep the license and [NOTICE](NOTICE) files and credit **DFD (dfdx047)** ([https://github.com/dfdx047/Fractal_Shaders](https://github.com/dfdx047/Fractal_Shaders)).
+- Community shader caches are **not** licensed by DFD (dfdx047); see [NOTICE](NOTICE) for origin details.
+

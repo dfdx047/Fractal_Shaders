@@ -1,4 +1,7 @@
 #!/bin/bash
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 DFD (dfdx047)
+
 # Publishes the upload Worker to the Cloudflare account wrangler is logged in to.
 # 1st time: creates the KV namespace and asks for the GitHub token (paste it; it is stored as a Worker secret).
 set -e

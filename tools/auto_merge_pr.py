@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 DFD (dfdx047)
+
 """Automated PR validator, auto-merger, cache publisher, and cleaner for dfdx047/Fractal_Shaders."""
 import json
 import os
